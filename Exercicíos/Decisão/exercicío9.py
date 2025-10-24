@@ -22,3 +22,9 @@ else:
         print(f"Ordem Decrescente: {n3}, {n1}, {n2}")
     else:
         print(f"Ordem Decrescente: {n3}, {n2}, {n1}")
+
+vetor = [n1, n2, n3]
+vetor = sorted(vetor,reverse=True)
+
+
+

@@ -6,17 +6,17 @@ print("1-Domingo, 2- Segunda, 3- Terça, 4-Quarta, 5-Quinta, 6-Sexta, 7-Sábado"
 dia = int(input("Digite um número:"))
 
 if dia == 1:
-    print("Domigo")
+    print("Domingo")
 elif dia == 2:
-    print("Segunda")
+    print("Segunda-feira")
 elif dia == 3:
-    print("Terça")
+    print("Terça-feira")
 elif dia == 4:
-    print("Quarta")
+    print("Quarta-feira")
 elif dia == 5:
-    print("Quinta")
+    print("Quinta-feira")
 elif dia == 6:
-    print("Sexta")
+    print("Sexta-feira")
 elif dia == 7:
     print("Sábado")
 else:
