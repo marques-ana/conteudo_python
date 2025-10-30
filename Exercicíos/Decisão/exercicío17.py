@@ -58,4 +58,3 @@ print(f"{qtd_cinco} notas de 5")
 print(f"{qtd_dois} notas de 2")
 print(f"{qtd_um} notas de 1")
 
-
